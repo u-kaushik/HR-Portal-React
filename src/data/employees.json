@@ -1,0 +1,46 @@
+[
+  {
+    "id": "EMP-101",
+    "name": "Aisha Khan",
+    "email": "aisha.khan@peopleops.test",
+    "department": "People",
+    "role": "HR Manager",
+    "location": "London",
+    "status": "Active",
+    "startDate": "2022-03-14",
+    "phone": "+44 7700 900101"
+  },
+  {
+    "id": "EMP-102",
+    "name": "Morgan Lee",
+    "email": "morgan.lee@peopleops.test",
+    "department": "Engineering",
+    "role": "MERN Developer",
+    "location": "Manchester",
+    "status": "Active",
+    "startDate": "2023-09-04",
+    "phone": "+44 7700 900102"
+  },
+  {
+    "id": "EMP-103",
+    "name": "Sofia Patel",
+    "email": "sofia.patel@peopleops.test",
+    "department": "Finance",
+    "role": "Payroll Analyst",
+    "location": "Birmingham",
+    "status": "Onboarding",
+    "startDate": "2026-05-06",
+    "phone": "+44 7700 900103"
+  },
+  {
+    "id": "EMP-104",
+    "name": "Daniel Reed",
+    "email": "daniel.reed@peopleops.test",
+    "department": "Operations",
+    "role": "Operations Associate",
+    "location": "Leeds",
+    "status": "Active",
+    "startDate": "2024-01-22",
+    "phone": "+44 7700 900104"
+  }
+]

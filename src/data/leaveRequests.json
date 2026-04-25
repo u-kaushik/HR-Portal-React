@@ -1,0 +1,35 @@
+[
+  {
+    "id": "LR-201",
+    "employeeId": "EMP-102",
+    "employeeName": "Morgan Lee",
+    "type": "Annual Leave",
+    "from": "2026-05-18",
+    "to": "2026-05-22",
+    "days": "5",
+    "status": "Pending",
+    "reason": "Family holiday"
+  },
+  {
+    "id": "LR-202",
+    "employeeId": "EMP-104",
+    "employeeName": "Daniel Reed",
+    "type": "Sick Leave",
+    "from": "2026-04-20",
+    "to": "2026-04-21",
+    "days": "2",
+    "status": "Approved",
+    "reason": "Medical appointment and recovery"
+  },
+  {
+    "id": "LR-203",
+    "employeeId": "EMP-103",
+    "employeeName": "Sofia Patel",
+    "type": "Personal Leave",
+    "from": "2026-06-02",
+    "to": "2026-06-02",
+    "days": "1",
+    "status": "Pending",
+    "reason": "Appointment"
+  }
+]
